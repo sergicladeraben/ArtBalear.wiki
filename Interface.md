@@ -1,0 +1,6 @@
+# Diseño de la interfaz
+## Día 2, 02/12/2021
+###  Tiempo de realización: 2 horas
+
+En el segundo día del miniproyecto, lo que hemos hecho ha sido comentar y ver distintas formas las cuales podemos plasmar lo que nos pide el cliente. Precisamente nos hemos centrado en el inicio de sesión y el menú. Nada más entrar, la app pedirá al usuario si desea iniciar sesión o desea registrarse. En la ventana de registro, el usuario deberá poner sus datos: correo electrónico, nombre, apellidos, fecha de nacimiento y género. Al registrarse, se le enviará un correo electrónico con su contraseña y, será añadido a la base de datos como nuevo. Al iniciar sesión, la app buscará al usuario a partir de su correo y contraseña, si este es nuevo, se cambiará a otra ventana para poder cambiar su contraseña a una inventada por él.
+Una vez dentro del Menú, tendrá las opciones de buscar el nombre de los sitios, buscarlos por población, acceder a los ajustes de su perfil (con la opción de eliminar su cuenta) y un modo admin, que se podrá visualizar solamente si es administrador.
