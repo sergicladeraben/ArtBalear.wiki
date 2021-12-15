@@ -1,6 +1,6 @@
-#Acabando la tablas de la Base de Datos y creacion de DataAcces.
-#Dia 4, 13/12/2021
-##Tiempo de realización: 1 Hora 30 Minutos
+# Acabando la tablas de la Base de Datos y creacion de DataAcces.
+# Dia 4, 13/12/2021
+## Tiempo de realización: 1 Hora 30 Minutos
 
 Durante el dia 13/12/2021 nos dedicamos a acabar las tablas de la base de datos en cuestión. Siguiendo lo pre-escrito anteriormente en nuestras hojas de trabajo. A continuación seguimos con la creación de nuestro proyecto en NetBeans y nos dedicamos a implementar el archivo java: DataAcces. Posteriormente realizamos el codigo de conexión con nuestra base de datos de Azure.
 
